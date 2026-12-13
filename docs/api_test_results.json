@@ -1,0 +1,160 @@
+{
+ "suite": "API/integration (unittest, real HTTP server, temp SQLite DB)",
+ "run_at": "2026-11-25 08:18:48",
+ "seconds": 36.4,
+ "total": 25,
+ "passed": 25,
+ "failed": 0,
+ "tests": [
+  {
+   "id": "test_01_server_starts_health",
+   "doc": "",
+   "result": "PASS",
+   "detail": ""
+  },
+  {
+   "id": "test_02_database_connection_and_tables",
+   "doc": "",
+   "result": "PASS",
+   "detail": ""
+  },
+  {
+   "id": "test_03_all_ten_interfaces_load",
+   "doc": "",
+   "result": "PASS",
+   "detail": ""
+  },
+  {
+   "id": "test_04_login_valid",
+   "doc": "",
+   "result": "PASS",
+   "detail": ""
+  },
+  {
+   "id": "test_05_login_invalid_rejected",
+   "doc": "",
+   "result": "PASS",
+   "detail": ""
+  },
+  {
+   "id": "test_06_logout",
+   "doc": "",
+   "result": "PASS",
+   "detail": ""
+  },
+  {
+   "id": "test_07_admin_authorization",
+   "doc": "",
+   "result": "PASS",
+   "detail": ""
+  },
+  {
+   "id": "test_08_password_stored_hashed",
+   "doc": "",
+   "result": "PASS",
+   "detail": ""
+  },
+  {
+   "id": "test_09_modify_simulation_and_dashboard_updates",
+   "doc": "",
+   "result": "PASS",
+   "detail": ""
+  },
+  {
+   "id": "test_10_invalid_data_rejected",
+   "doc": "",
+   "result": "PASS",
+   "detail": ""
+  },
+  {
+   "id": "test_11_classroom_status_and_reservation",
+   "doc": "",
+   "result": "PASS",
+   "detail": ""
+  },
+  {
+   "id": "test_12_reservation_validation",
+   "doc": "",
+   "result": "PASS",
+   "detail": ""
+  },
+  {
+   "id": "test_13_parking_library_cafeteria_updates",
+   "doc": "",
+   "result": "PASS",
+   "detail": ""
+  },
+  {
+   "id": "test_14_prediction_valid_bounds",
+   "doc": "",
+   "result": "PASS",
+   "detail": ""
+  },
+  {
+   "id": "test_15_prediction_responds_to_scenario",
+   "doc": "",
+   "result": "PASS",
+   "detail": ""
+  },
+  {
+   "id": "test_16_recommendations_dynamic",
+   "doc": "",
+   "result": "PASS",
+   "detail": ""
+  },
+  {
+   "id": "test_17_reports_generation",
+   "doc": "",
+   "result": "PASS",
+   "detail": ""
+  },
+  {
+   "id": "test_18_csv_export",
+   "doc": "",
+   "result": "PASS",
+   "detail": ""
+  },
+  {
+   "id": "test_19_reset_defaults",
+   "doc": "",
+   "result": "PASS",
+   "detail": ""
+  },
+  {
+   "id": "test_20_activity_log",
+   "doc": "",
+   "result": "PASS",
+   "detail": ""
+  },
+  {
+   "id": "test_21_error_handling",
+   "doc": "",
+   "result": "PASS",
+   "detail": ""
+  },
+  {
+   "id": "test_22_login_rate_limit",
+   "doc": "",
+   "result": "PASS",
+   "detail": ""
+  },
+  {
+   "id": "test_23_knn_no_leakage_and_beats_baseline",
+   "doc": "",
+   "result": "PASS",
+   "detail": ""
+  },
+  {
+   "id": "test_24_persistence_after_restart",
+   "doc": "",
+   "result": "PASS",
+   "detail": ""
+  },
+  {
+   "id": "test_25_admin_password_env_change",
+   "doc": "",
+   "result": "PASS",
+   "detail": ""
+  }
+ ]
+}

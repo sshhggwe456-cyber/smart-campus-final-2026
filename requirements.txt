@@ -1,0 +1,4 @@
+# The application itself needs NO third-party packages (Python 3.9+ standard library only).
+# Optional – only for the browser tests and for regenerating the evidence charts:
+playwright>=1.40
+matplotlib>=3.7

@@ -1,0 +1,104 @@
+{
+ "browser": "Chromium (Playwright headless)",
+ "run_at": "2026-11-25 08:19:35",
+ "passed": 24,
+ "failed": 0,
+ "tests": [
+  {
+   "test": "UI-load dashboard",
+   "result": "PASS"
+  },
+  {
+   "test": "UI-load classrooms",
+   "result": "PASS"
+  },
+  {
+   "test": "UI-load parking",
+   "result": "PASS"
+  },
+  {
+   "test": "UI-load cafeteria",
+   "result": "PASS"
+  },
+  {
+   "test": "UI-load library",
+   "result": "PASS"
+  },
+  {
+   "test": "UI-load crowd",
+   "result": "PASS"
+  },
+  {
+   "test": "UI-load prediction",
+   "result": "PASS"
+  },
+  {
+   "test": "UI-load recommendations",
+   "result": "PASS"
+  },
+  {
+   "test": "UI-load reports",
+   "result": "PASS"
+  },
+  {
+   "test": "UI-sidebar navigation across 10 pages",
+   "result": "PASS"
+  },
+  {
+   "test": "UI-classroom search/filter + empty state",
+   "result": "PASS"
+  },
+  {
+   "test": "UI-prediction selection and model evaluation",
+   "result": "PASS"
+  },
+  {
+   "test": "UI-crowd schematic map (5 zones) + disclaimer",
+   "result": "PASS"
+  },
+  {
+   "test": "UI-login rejects wrong password",
+   "result": "PASS"
+  },
+  {
+   "test": "UI-login with correct credentials",
+   "result": "PASS"
+  },
+  {
+   "test": "UI-edit occupancy reflected on Parking + Dashboard",
+   "result": "PASS"
+  },
+  {
+   "test": "UI-over-capacity value rejected with error message",
+   "result": "PASS"
+  },
+  {
+   "test": "UI-classroom reservation edit reflected",
+   "result": "PASS"
+  },
+  {
+   "test": "UI-high/low scenarios, reset, activity log",
+   "result": "PASS"
+  },
+  {
+   "test": "UI-reports filter + CSV download",
+   "result": "PASS"
+  },
+  {
+   "test": "UI-logout",
+   "result": "PASS"
+  },
+  {
+   "test": "UI-interactive chart tooltip",
+   "result": "PASS"
+  },
+  {
+   "test": "UI-mobile responsive (390px): no overflow on 10 pages, menu opens",
+   "result": "PASS"
+  },
+  {
+   "test": "UI-no JavaScript/console errors in whole session",
+   "result": "PASS"
+  }
+ ]
+}

@@ -1,0 +1,12 @@
+services:
+  - type: web
+    name: smart-campus
+    runtime: python
+    plan: free
+    buildCommand: "echo no build needed"
+    startCommand: "python3 server.py"
+    envVars:
+      - key: CAMPUS_HOST
+        value: 0.0.0.0
+      - key: CAMPUS_ADMIN_PASSWORD
+        generateValue: true
